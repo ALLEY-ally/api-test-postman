@@ -1,0 +1,6 @@
+$kind: http-request
+name: 获取验证码
+description: ""
+url: http://kdtx-test.itheima.net/api/captchaImage
+method: GET
+order: 1783500969279
